@@ -1,5 +1,5 @@
 # 👹 Goblin’s Demonic Tiny Web Server (GDTWS)
-<img art="art/banner - light.png"> 
+<img src="art/banner - light.png"> 
 **GDTWS** — the *Goblin’s Demonic Tiny Web Server* — is a **blazing-fast**, single-binary HTTP file server written in **C++**, powered by [`cpp-httplib`](https://github.com/yhirose/cpp-httplib) and built with the [`cook`](https://github.com/darkyboys/cook) build system.
 
 It’s small, fast, and unreasonably aggressive at serving your files.  
