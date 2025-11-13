@@ -1,0 +1,6 @@
+@show_logs true
+global: compiler_arguments = "-O2"
+src/server.cc: out = "gdtws"
+
+# @callback cp bin/server.start server
+# @callback cd server && ./server.start # Start the server
