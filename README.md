@@ -27,7 +27,7 @@ This project uses the [**Cook**](https://github.com/darkyboys/cook) build system
 ### 🔨 To build:
 ```bash
 git clone https://github.com/darkyboys/gdtws
-cd gdtws/src
+cd gdtws
 cook
 ````
 
